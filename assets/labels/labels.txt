@@ -1,0 +1,7 @@
+banana
+apple
+lettuce
+pork
+beef
+milk
+eggs

@@ -1,0 +1,54 @@
+name: expiry_manager
+description: Expiry manager - full prototype (Flutter 3.36.0 compatible)
+version: 0.0.1
+
+environment:
+  sdk: ^3.10.0-162.1.beta
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+  uuid: ^4.5.1
+  path_provider: ^2.0.11
+  flutter_local_notifications: ^19.4.2
+  timezone: ^0.10.1
+  workmanager: ^0.9.0+3
+  flutter_tesseract_ocr: ^0.4.29
+  image: ^4.5.4
+  # tflite_flutter: ^0.9.0
+  # tflite_flutter_helper: ^0.2.1
+  tflite: ^1.1.2
+  image_picker: ^1.2.0
+  realm: ^20.1.1
+  hive_flutter: ^1.1.0
+  csv: ^6.0.0
+  camera: ^0.11.2
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+  qr_code_scanner: ^1.0.1
+  shared_preferences: ^2.2.2
+  share_plus: ^12.0.0
+  permission_handler: ^11.0.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: any
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/mobilenet_v1_1.0_224.tflite
+    - assets/labels/labels.txt
+    - assets/images/
+    - assets/test_dataset/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: lib/icons/icon.png
+
+dependency_overrides:
+  sane_uuid: ^1.1.0
